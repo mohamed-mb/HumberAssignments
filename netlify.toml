@@ -1,0 +1,4 @@
+# Plain static HTML site: no framework, package manager, or build step.
+# The site's files live in WebDevelopment/, so publish that folder as-is.
+[build]
+  publish = "WebDevelopment"
