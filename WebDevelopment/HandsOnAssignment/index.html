@@ -6,6 +6,45 @@
     <title>Hello World</title>
 </head>
 <body>
-    <label>My name is Mohamed Ali</label>
+  <header>
+    <img
+src="https://upload.wikimedia.org/wikipedia/commons/8/89/Portrait_Placeholder.png"
+  alt="Portrait placeholder silhouette for the user profile"
+  width="180"
+  height="180"
+>
+    <p><strong>Mohamed Ali M Batcha</strong></p>
+  </header>
+
+  <main id="main-content">
+    <h1>iOS Developer</h1>
+    <p>Building reliable, scalable mobile products.</p>
+    <hr>
+    <section id="contact" aria-labelledby="contact-heading">
+  <h2 id="contact-heading">Contact Me</h2>
+
+  <form>
+    <fieldset>
+          <legend>Send a Direct Message</legend>
+    <div>
+      <label for="contact-name">Name</label>
+      <input id="contact-name" name="name" type="text" required>
+    </div>
+
+    <div>
+      <label for="contact-email">Email</label>
+      <input id="contact-email" name="email" type="email" required>
+    </div>
+
+    <div>
+      <label for="contact-message">Message</label>
+      <textarea id="contact-message" name="message" rows="5" required></textarea>
+    </div>
+
+    <button type="submit">Send Message</button>
+      </fieldset>
+  </form>
+</section>
+  </main>
 </body>
 </html>
