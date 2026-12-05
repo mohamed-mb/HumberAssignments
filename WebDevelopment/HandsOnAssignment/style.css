@@ -1,0 +1,5 @@
+body{
+    background-color: var(--primary-color);
+    color: var(--label-primary-color);
+    font-family: var(--font-family);
+}
