@@ -3,6 +3,10 @@ body{
     color: var(--label-primary-color);
     font-family: var(--font-family);
 }
+.profile-image{
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
 
 .navbar{
     display: flex;
