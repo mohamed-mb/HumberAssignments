@@ -24,10 +24,9 @@
       <h2>Tirunelveli, Tamil Nadu,India to Scarborough, Ontario, Canada</h2>
       <p>Building reliable, scalable mobile products.</p>
       <p>
-        I am a passionate iOS developer with experience in building
-        high-quality mobile applications. I enjoy working on challenging
-        projects and continuously learning new technologies to improve my
-        skills.
+        I am a passionate iOS developer with experience in building high-quality
+        mobile applications. I enjoy working on challenging projects and
+        continuously learning new technologies to improve my skills.
       </p>
       <hr />
       <!--navigation bar-->
@@ -39,21 +38,28 @@
           <li><a href="#contact">Contact Me</a></li>
         </ul>
       </nav>
-       <!-- work section -->
+      <!-- work section -->
       <section id="work" aria-labelledby="work-heading">
         <h2 id="work-heading">Work</h2>
-        <p>
-          I shipped InfyMe - Enterprise Employee Experience platform.
-        </p>
+        <p>I shipped InfyMe - Enterprise Employee Experience platform.</p>
       </section>
       <!--my journey section-->
       <section id="journey" aria-labelledby="journey-heading">
         <h2 id="journey-heading">My Journey</h2>
         <ul>
-          <li>2012 - B.Tech - Information Technology - Graduated from AMS College of Engineering, Anna University, Chennai, Tamil Nadu, India</li>
-          <li>2014 - M.E - Embedded Systems Technologies - Graduated from Sri Sai Ram Engineering College, Anna University, Chennai, Tamil Nadu, India</li>
+          <li>
+            2012 - B.Tech - Information Technology - Graduated from AMS College
+            of Engineering, Anna University, Chennai, Tamil Nadu, India
+          </li>
+          <li>
+            2014 - M.E - Embedded Systems Technologies - Graduated from Sri Sai
+            Ram Engineering College, Anna University, Chennai, Tamil Nadu, India
+          </li>
           <li>2014 - Trained at Infosys, Mysuru, Karnataka, India</li>
-          <li>2014 to 2026 - Worked for Infosys at Mysuru, Thiruvanthapuram, Coimbatore</li>
+          <li>
+            2014 to 2026 - Worked for Infosys at Mysuru, Thiruvanthapuram,
+            Coimbatore
+          </li>
           <li>2026 - Immigrated to Scarborough, Ontario, Canada</li>
         </ul>
       </section>
@@ -76,18 +82,150 @@
         <form>
           <fieldset>
             <legend>Send a Direct Message</legend>
-            <div>
-              <label for="contact-name">Name</label>
-              <input id="contact-name" name="name" type="text" required />
+            <div class="form-element">
+              <label class="form-label" for="full-name">Full Name:</label>
+              <input
+                type="text"
+                id="full-name"
+                name="full_name"
+                placeholder="Jane Doe"
+                required
+              />
             </div>
+            <br />
 
-            <div>
-              <label for="contact-email">Email</label>
-              <input id="contact-email" name="email" type="email" required />
+            <div class="form-element">
+              <label class="form-label" for="contact-email">Email:</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="jane.doe@example.com"
+                required
+              />
             </div>
+            <br />
 
-            <div>
-              <label for="contact-message">Message</label>
+            <div class="form-element">
+              <label class="form-label" for="phone">Phone Number (tel):</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+1 (555) 123-4567"
+              />
+            </div>
+            <br />
+
+            <div class="form-element">
+              <label class="form-label" for="website"
+                >LinkedIn Profile (url):</label
+              >
+              <input
+                type="url"
+                id="website"
+                name="website"
+                placeholder="https://example.com"
+              />
+            </div>
+            <br />
+
+            <div class="form-element">
+              <label class="form-label" for="experience">
+                Years of Experience (number):</label
+              >
+              <input
+                type="number"
+                id="experience"
+                name="experience"
+                min="0"
+                max="50"
+                step="1"
+                value="5"
+              />
+            </div>
+            <br />
+
+            <div class="form-element">
+              <label class="form-label" for="meeting-date"
+                >Meeting Date (date):</label
+              >
+              <input type="date" id="meeting-date" name="meeting_date" />
+            </div>
+            <br />
+
+            <div class="form-element">
+              <label class="form-label" for="meeting-time"
+                >Preffered Time (date):</label
+              >
+              <input type="time" id="meeting-time" name="meeting_time" />
+            </div>
+            <br />
+
+            <div class="form-element">
+              <label class="form-label" for="contact-method"
+                >Preffered Contact Method:</label
+              >
+              <select id="contact-method" name="contact_method">
+                <option value="email">Email</option>
+                <option value="phone">Phone</option>
+                <option value="linkedin">LinkedIn</option>
+              </select>
+            </div>
+            <br />
+
+            <div class="form-element">
+              <label class="form-label">Type of Work:</label>
+
+              <div>
+                <input
+                  type="radio"
+                  id="full-time"
+                  name="full_time"
+                  value="full-time"
+                  checked
+                />
+                <label for="full-time">Full-time</label>
+              </div>
+
+              <div>
+                <input
+                  type="radio"
+                  id="part-time"
+                  name="full_time"
+                  value="part-time"
+                />
+                <label for="part-time">Part-time</label>
+              </div>
+
+              <div>
+                <input
+                  type="radio"
+                  id="contract"
+                  name="full_time"
+                  value="contract"
+                />
+                <label for="contract">Contract</label>
+              </div>
+            </div>
+            <br />
+
+            <div class="form-element">  
+              <label class="form-label" for="satisfaction">Satisfaction Level (range):</label>
+              <input
+                type="range"
+                id="satisfaction"
+                name="satisfaction"
+                min="0"
+                max="100"
+                value="80"
+              />
+            </div>
+            <br/>
+
+            <div class="form-element">
+              <label class="form-label" for="contact-message">Message:</label>
+              <br />
               <textarea
                 id="contact-message"
                 name="message"
@@ -95,6 +233,20 @@
                 required
               ></textarea>
             </div>
+            <br />
+
+            <div>
+              <input
+                type="checkbox"
+                id="terms-conditions"
+                name="terms"
+                value="accepted"
+              />
+              <label for="terms-conditions"
+                >I agree to the terms and conditions</label
+              >
+            </div>
+            <br />
 
             <button type="submit">Send Message</button>
           </fieldset>
