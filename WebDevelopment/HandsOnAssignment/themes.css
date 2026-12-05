@@ -1,5 +1,4 @@
 :root {
-    --primary-color: #db34bf;
     --secondary-color: #652ecc;
     --label-primary-color: #f5f5f5;
     --label-secondary-color: #333333;
@@ -7,4 +6,21 @@
     --label-navigation-background-color: #71eb2b;
     --font-family: 'Arial', sans-serif;
 
+}
+
+:root {
+  /* 70% Base */
+  --bg-page: #F8FAFC;
+  --bg-surface: #FFFFFF;
+
+  /* 20% Supporting */
+  --text-heading: #0F172A;
+  --text-body: #475569;
+  --text-muted: #64748B;
+  --border-subtle: #E2E8F0;
+
+  /* 10% Accent */
+  --accent-primary: #006BDF;
+  --accent-hover: #0053B3;
+  --accent-subtle: #EFF6FF;
 }
