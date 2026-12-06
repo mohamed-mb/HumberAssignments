@@ -24,7 +24,7 @@
       <h2>Tirunelveli, Tamil Nadu,India to Scarborough, Ontario, Canada</h2>
       <p>Building reliable, scalable mobile products.</p>
       <p>
-        I am a passionate iOS developer with experience in building high-quality
+        You can call me <b>Mohamed</b>, I am a passionate iOS developer with experience in building high-quality
         mobile applications. I enjoy working on challenging projects and
         continuously learning new technologies to improve my skills.
       </p>
@@ -51,7 +51,7 @@
             />
             <span class="card-badge">Native iOS App</span>
           </div>
-         
+
           <div class="project-card-body">
             <h3 class="project-card-title">InfyMe</h3>
             <p class="project-card-description">
@@ -99,11 +99,12 @@
           <li>Git</li>
         </ul>
       </section>
+
       <!--contact me section-->
       <section id="contact" aria-labelledby="contact-heading">
         <h2 id="contact-heading">Contact Me</h2>
-        <form>
-          <fieldset>
+        <form class="contact-form" action="#contact" method="post">
+          <fieldset class="form-group">
             <legend>Send a Direct Message</legend>
             <div class="form-element">
               <label class="form-label" for="full-name">Full Name:</label>
@@ -179,68 +180,74 @@
 
             <div class="form-element">
               <label class="form-label" for="meeting-time"
-                >Preffered Time (date):</label
+                >Preferred Time (time):</label
               >
               <input type="time" id="meeting-time" name="meeting_time" />
             </div>
             <br />
 
             <div class="form-element">
-              <label class="form-label" for="contact-method"
-                >Preffered Contact Method:</label
-              >
-              <select id="contact-method" name="contact_method">
-                <option value="email">Email</option>
-                <option value="phone">Phone</option>
-                <option value="linkedin">LinkedIn</option>
+              <label class="form-label" for="contact-subject">Subject:</label>
+              <select id="contact-subject" name="subject" required>
+                <option value="">-- Select a subject --</option>
+                <option value="senior-ios-role">
+                  Senior iOS Engineering Opportunity
+                </option>
+                <option value="contract-consulting">
+                  iOS Consulting / Contract
+                </option>
+                <option value="architecture-review">
+                  Swift / iOS Architecture Inquiry
+                </option>
+                <option value="general">General Inquiry</option>
               </select>
             </div>
             <br />
 
-            <div class="form-element">
-              <label class="form-label">Type of Work:</label>
+            <fieldset class="sub-fieldset">
+              <legend class="form-label">Type of Work:</legend>
 
-              <div>
+              <div class="choice-item">
                 <input
                   type="radio"
                   id="full-time"
-                  name="full_time"
+                  name="work_type"
                   value="full-time"
                   checked
                 />
                 <label for="full-time">Full-time</label>
               </div>
 
-              <div>
+              <div class="choice-item">
                 <input
                   type="radio"
                   id="part-time"
-                  name="full_time"
+                  name="work_type"
                   value="part-time"
                 />
                 <label for="part-time">Part-time</label>
               </div>
 
-              <div>
+              <div class="choice-item">
                 <input
                   type="radio"
                   id="contract"
-                  name="full_time"
+                  name="work_type"
                   value="contract"
                 />
                 <label for="contract">Contract</label>
               </div>
-            </div>
+            </fieldset>
             <br />
 
             <div class="form-element">
               <label class="form-label" for="satisfaction"
-                >Satisfaction Level (range):</label
+                >Priority / Urgency Level:</label
               >
               <input
                 type="range"
-                id="satisfaction"
-                name="satisfaction"
+                id="urgency"
+                name="urgency"
                 min="0"
                 max="100"
                 value="80"
@@ -260,7 +267,7 @@
             </div>
             <br />
 
-            <div>
+            <div class="form-element">
               <input
                 type="checkbox"
                 id="terms-conditions"
@@ -273,7 +280,7 @@
             </div>
             <br />
 
-            <button type="submit">Send Message</button>
+            <button class="submit-btn" type="submit">Send Message</button>
           </fieldset>
         </form>
       </section>

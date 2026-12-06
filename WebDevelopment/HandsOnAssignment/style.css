@@ -145,6 +145,110 @@ h2{
   transform: translateY(-0.125rem);
 }
 
+/*Contact section*/
+#contact{
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    max-width: 600px;
+}
+
+.form-group {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+}
+
+.form-group legend {
+  padding: 0 0.5rem;
+  font-weight: 700;
+  color: var(--text-heading);
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+  font-size: 0.925rem;
+  color: var(--text-subheading);
+}
+
+.form-element input:not([type="range"]),
+.form-element select,
+.form-element textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.65rem 0.75rem;
+  font: inherit;
+  border: 1.5px solid var(--border-subtle);
+  border-radius: 0.5rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.form-element textarea {
+  resize: vertical;
+}
+
+.sub-fieldset {
+  border: 0;
+  margin: 0 0 1.15rem;
+  padding: 0;
+}
+
+.choice-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.form-element input[type="checkbox"],
+.choice-item input[type="radio"] {
+    width: 1rem;
+    height: 1rem;
+    accent-color: var(--accent-primary);
+    cursor: pointer;
+}
+
+/* Visible focus indicators for keyboard navigation */
+.form-element input:focus,
+.form-element select:focus,
+.form-element textarea:focus {
+  outline: none;
+}
+
+.form-element input:focus-visible,
+.form-element select:focus-visible,
+.form-element textarea:focus-visible {
+  background-color: var(--bg-surface);
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3.5px var(--focus-ring);
+}
+
+.choice-item input:focus-visible,
+.submit-btn:focus-visible {
+  outline: 2.5px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+.submit-btn {
+  margin-top: 0.5rem;
+  padding: 0.7rem 1.35rem;
+  font: inherit;
+  font-weight: 600;
+  color: #FFFFFF;
+  background-color: var(--accent-primary);
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: var(--accent-hover);
+}
+
+
 /* Media */
 @media (max-width: 600px) {
   .navbar {

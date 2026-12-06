@@ -3,6 +3,7 @@
   --bg-surface: #FFFFFF;
 
   --text-heading: #0F172A;
+  --text-subheading: #29384d;
   --text-body: #475569;
   --text-muted: #64748B;
   --border-subtle: #E2E8F0;
@@ -13,4 +14,5 @@
   
   --bg-badge: rgba(15, 23, 42, 0.82);
   --font-family: 'Arial', sans-serif;
+  --focus-ring: rgba(0, 107, 223, 0.24);
 }
