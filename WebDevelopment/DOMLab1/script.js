@@ -1,4 +1,8 @@
 function addElement(item){
+
+    if (!item) {
+        return;
+    }
   const listHtml = `<li> ${item} </li>`
   console.log("Button clicked:", listHtml);
   lstContainer.innerHTML += listHtml;
