@@ -1,0 +1,65 @@
+//array of project objects - database
+const projects = [
+  {
+    id: 1,
+    title: "ABC Project",
+    description: "A modern project that does ABC",
+    date: "2026-06-01",
+    url: "#project-1",
+  },
+  {
+    id: 2,
+    title: "XYZ Project",
+    description: "A modern project that does XYZ",
+    date: "2026-06-02",
+    url: "#project-2",
+  },
+  {
+    id: 3,
+    title: "123 Project",
+    description: "A modern project that does 123",
+    date: "2026-06-03",
+    url: "#project-3",
+  },
+  {
+    id: 4,
+    title: "My Project",
+    description: "A modern website that does My Project",
+    date: "2026-06-04",
+    url: "#project-4",
+  },
+  {
+    id: 5,
+    title: "InfyMe Project",
+    description: "A modern enterprise website that does employee management",
+    date: "2026-06-05",
+    url: "#project-5",
+  },
+];
+
+/*Initializes the project variables*/
+
+const container = document.getElementById("myProjectsContainer");
+const searchInput = document.getElementById("searchInput");
+
+/* Function to display projects */
+function displayProjects(projectsToDisplay) {
+  container.innerHTML = ""; // Clear previous results
+  projectsToDisplay.forEach((project) => {
+    const projectElement = document.createElement("div");
+    projectElement.classList.add("my-project-cards");
+    projectElement.innerHTML = `
+            <div class="my-project-card-body">
+        <h3 class="my-project-card-title">${project.title}</h3>
+        <p class="my-project-card-description">${project.description}</p>
+        <p class="my-project-card-date">Created: ${project.date}</p>
+      </div>
+      <div class="my-project-card-footer">
+        <a href="${project.url || "#"}" class="my-project-card-btn">View Project</a>
+      </div>
+        `;
+    container.appendChild(projectElement);
+  });
+}
+
+displayProjects(projects); // Display all projects initially
