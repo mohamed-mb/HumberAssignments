@@ -45,6 +45,11 @@ const searchInput = document.getElementById("searchInput");
 /* Function to display projects */
 function displayProjects(projectsToDisplay) {
   container.innerHTML = ""; // Clear previous results
+  if (projectsToDisplay.length === 0) {
+    container.innerHTML = `<p>No matching projects found.</p>`;
+    return;
+  }
+  
   projectsToDisplay.forEach((project) => {
     const projectElement = document.createElement("div");
     projectElement.classList.add("my-project-cards");
@@ -61,5 +66,21 @@ function displayProjects(projectsToDisplay) {
     container.appendChild(projectElement);
   });
 }
+
+searchInput.addEventListener("input", (event) => {
+  const query = event.target.value.trim().toLowerCase();
+  const filtered = [];
+
+  for (let i = 0; i < projects.length; i++) {
+    const proj = projects[i];
+    if (
+      proj.title.toLowerCase().includes(query)
+    ) {
+      filtered.push(proj);
+    }
+  }
+  console.log("Filtered projects:", filtered); // Log the filtered projects
+  displayProjects(filtered);
+});
 
 displayProjects(projects); // Display all projects initially
