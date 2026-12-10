@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+  <header class="page-header">
+    <h1>Team Directory</h1>
+    <p class="subtitle">Live data from <code>jsonplaceholder.typicode.com</code></p>
+  </header>
+
+  <main class="layout">
+    <!-- Loading and error messages go here. aria-live makes screen readers announce them. -->
+    <div id="status" class="status" aria-live="polite"></div>
+
+    <!-- One card per user -->
+    <ul id="users" class="user-grid"></ul>
+
+    <!-- Stretch goal: the selected user's posts -->
+    <aside id="detail" class="detail" hidden></aside>
+  </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
