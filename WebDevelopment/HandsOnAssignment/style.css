@@ -463,3 +463,41 @@ h2{
 .my-project-card-btn:hover {
   background-color: #1d4ed8;
 }
+
+/* ---------- Status: loading and error ---------- */
+
+.status:empty {
+  display: none;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: var(--card);
+  border-radius: var(--radius);
+}
+
+/* Add the class "loading" to #status to show a spinner */
+.status.loading::before {
+  content: "";
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 3px solid var(--border);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Add the class "error" to #status for a friendly error box */
+.status.error {
+  color: var(--error);
+  background: var(--error-bg);
+  border: 1px solid var(--error);
+}
