@@ -49,7 +49,7 @@ function displayProjects(projectsToDisplay) {
     container.innerHTML = `<p>No matching projects found.</p>`;
     return;
   }
-  
+
   projectsToDisplay.forEach((project) => {
     const projectElement = document.createElement("div");
     projectElement.classList.add("my-project-cards");
@@ -73,9 +73,7 @@ searchInput.addEventListener("input", (event) => {
 
   for (let i = 0; i < projects.length; i++) {
     const proj = projects[i];
-    if (
-      proj.title.toLowerCase().includes(query)
-    ) {
+    if (proj.title.toLowerCase().includes(query)) {
       filtered.push(proj);
     }
   }
@@ -83,4 +81,43 @@ searchInput.addEventListener("input", (event) => {
   displayProjects(filtered);
 });
 
+//function to fetch from API
+const API_URL =
+  "https://magnetikworks.github.io/project-data/data/projects.json";
+const statusEl = document.querySelector("#status");
+
+async function fetchProjects() {
+  try {
+    showLoading(true);
+    const response = await fetch(API_URL);
+    if (!response.ok) {
+      throw new Error(`HTTP error! status: ${response.status}`);
+    }
+    const data = await response.json();
+    console.table(data); // Log the fetched projects
+    showLoading(false);
+    //displayProjects(data);
+  } catch (error) {
+    showLoading(false);
+    console.error("Error fetching projects:", error);
+    statusEl.textContent = "";
+    statusEl.textContent = "Failed to load projects.";
+    statusEl.classList.remove("loading");
+    statusEl.classList.add("error");
+  }
+}
+
+function showLoading(isLoading) {
+  if (isLoading) {
+    statusEl.textContent = "Loading Projects…";
+    statusEl.classList.remove("error");
+    statusEl.classList.add("loading");
+  } else {
+    statusEl.textContent = "";
+    statusEl.classList.remove("loading");
+    statusEl.classList.remove("error");
+  }
+}
+
+//startup code
 displayProjects(projects); // Display all projects initially
