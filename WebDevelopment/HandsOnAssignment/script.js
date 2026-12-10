@@ -41,7 +41,7 @@ const projects = [
 
 const container = document.getElementById("myProjectsContainer");
 const searchInput = document.getElementById("searchInput");
-
+let apiProjects = [];
 /* Function to display projects */
 function displayProjects(projectsToDisplay) {
   container.innerHTML = ""; // Clear previous results
@@ -55,9 +55,9 @@ function displayProjects(projectsToDisplay) {
     projectElement.classList.add("my-project-cards");
     projectElement.innerHTML = `
             <div class="my-project-card-body">
-        <h3 class="my-project-card-title">${project.title}</h3>
-        <p class="my-project-card-description">${project.description}</p>
-        <p class="my-project-card-date">Created: ${project.date}</p>
+        <h3 class="my-project-card-title">${project.projectName}</h3>
+        <p class="my-project-card-description">${project.projectDescription}</p>
+        <p class="my-project-card-date">Created: ${project.projectDate}</p>
       </div>
       <div class="my-project-card-footer">
         <a href="${project.url || "#"}" class="my-project-card-btn">View Project</a>
@@ -71,9 +71,9 @@ searchInput.addEventListener("input", (event) => {
   const query = event.target.value.trim().toLowerCase();
   const filtered = [];
 
-  for (let i = 0; i < projects.length; i++) {
-    const proj = projects[i];
-    if (proj.title.toLowerCase().includes(query)) {
+  for (let i = 0; i < apiProjects.length; i++) {
+    const proj = apiProjects[i];
+    if (proj.projectName.toLowerCase().includes(query)) {
       filtered.push(proj);
     }
   }
@@ -93,10 +93,11 @@ async function fetchProjects() {
     if (!response.ok) {
       throw new Error(`HTTP error! status: ${response.status}`);
     }
-    const data = await response.json();
-    console.table(data); // Log the fetched projects
+    apiProjects = await response.json();
+    console.table(apiProjects); // Log the fetched projects
+    console.log(apiProjects); // Log the fetched projects
     showLoading(false);
-    //displayProjects(data);
+    displayProjects(apiProjects);
   } catch (error) {
     showLoading(false);
     console.error("Error fetching projects:", error);
@@ -120,4 +121,5 @@ function showLoading(isLoading) {
 }
 
 //startup code
-displayProjects(projects); // Display all projects initially
+fetchProjects();
+//displayProjects(projects); // Display all projects initially
